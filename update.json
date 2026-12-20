@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "url": "https://github.com/solikhinsn/atra-explorer/releases/download/v1.2.0/AtraExplorer.exe",
+  "url": "https://github.com/solikhinsn/atra-explorer/releases/download/1.2.0/AtraExplorer.exe",
   "sha256": "EA0D98334687A8C470F3C349C172A0E5DCC7902AAF3B42713E30E750DD192AA4",
   "notes": "v1.2.0: Send to Desktop shortcut, dialog Properties, perbaikan ZIP & fallback app data."
 }
