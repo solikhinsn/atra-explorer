@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/solikhinsn/atra-explorer/releases/download/1.3.0/AtraExplorer.exe",
+  "version": "1.2.0",
+  "url": "https://github.com/solikhinsn/atra-explorer/releases/download/1.2.0/AtraExplorer.exe",
   "sha256": "12367FE99971BD6697A54526ED00735CCFF705F36FA781BFACDD14EFB0865B89",
   "notes": "v1.3.0: pencarian otomatis ke subfolder, preview DOCX & PDF, cari filename duplikat, layout row compact."
 }
