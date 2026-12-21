@@ -1,13 +1,11 @@
 {
-  "version": "1.3.0",
-  "tag": "1.3.0",
+  "version": "1.4.0",
+  "tag": "1.4.0",
   "published_at": "2026-12-21",
-  "asset_name": "AtraExplorer_Setup_1.3.0.exe",
-  "download_url": "https://github.com/solikhinsn/atra-explorer/releases/download/1.3.0/AtraExplorer_Setup_1.3.0.exe",
-  "sha256": "BA05D683485BC23C635FAAD289EEBCA2BBA190F0FCE27E234138BBB0333BE770",
+  "asset_name": "AtraExplorer_Setup_1.4.0.exe",
+  "download_url": "https://github.com/solikhinsn/atra-explorer/releases/download/1.4.0/AtraExplorer_Setup_1.4.0.exe",
+  "sha256": "B41616683E417BD295ACDE8E8E43348D39ABD6C1B670F44DC78256BC1C4D257D",
   "notes": [
-    "Menampilkan label volume Windows pada daftar drive di panel kiri.",
-    "Menambahkan sub-row kapasitas drive (free, persentase, dan total) di bawah node drive.",
-    "Mengosongkan kolom Size untuk folder di panel kanan dan meratakan kolom Date Modified ke kanan."
+    ""
   ]
 }
